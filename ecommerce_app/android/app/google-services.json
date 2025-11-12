@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "889602157865",
+    "project_id": "ecommerseappv2",
+    "storage_bucket": "ecommerseappv2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889602157865:android:ee3d7ac610d7af51b05b38",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889602157865-a1frk8j5g6f9b2rfv4j3uo0t1777tmdf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeOfxg6KUMFu2OXstDrFKyryHSYxnFVxU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889602157865-a1frk8j5g6f9b2rfv4j3uo0t1777tmdf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
